@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>백지욱 - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 바로가기</a>
+  <div class="bgfx" aria-hidden="true" data-bgfx>
+    <canvas class="sakura" data-sakura></canvas>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#">
+        <span class="brand__mark" aria-hidden="true">B</span>
+        <span class="brand__name">백지욱</span>
+      </a>
+
+      <nav class="nav" aria-label="주요 메뉴" data-nav>
+        <a class="nav__link is-active" href="#services">서비스</a>
+        <a class="nav__link" href="#works">프로젝트</a>
+        <a class="nav__link" href="#notes">블로그</a>
+        <a class="nav__link" href="#experience">경력</a>
+      </nav>
+
+      <div class="header__right">
+        <a class="phone" href="tel:+08201057676854">
+          <span class="phone__label">+082 (010) 5767-6854</span>
+        </a>
+
+        <button class="icon-btn" type="button" aria-label="다크 모드 전환" data-theme-toggle>
+          <span class="icon-btn__dot" aria-hidden="true"></span>
+        </button>
+
+        <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu" data-menu-btn>
+          <span class="menu-btn__bar" aria-hidden="true"></span>
+          <span class="menu-btn__bar" aria-hidden="true"></span>
+          <span class="menu-btn__bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile" id="mobileMenu" data-mobile>
+      <div class="container mobile__inner">
+        <a class="mobile__link" href="#services" data-mobile-link>서비스</a>
+        <a class="mobile__link" href="#works" data-mobile-link>프로젝트</a>
+        <a class="mobile__link" href="#notes" data-mobile-link>블로그</a>
+        <a class="mobile__link" href="#experience" data-mobile-link>경력</a>
+        <a class="mobile__cta" href="mailto:jiuk9987@gmail.com">jiuk9987@gmail.com</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <p class="pill">
+            <span class="pill__dot" aria-hidden="true"></span>
+            사이드 프로젝트 / 프리랜스 가능
+          </p>
+
+          <h1 class="hero__title">
+            안녕하세요,<br>
+            <span class="hero__title-accent">백지욱</span>입니다
+          </h1>
+
+          <p class="hero__sub">
+            사용자가 “빠르다/편하다”를 느끼는 UI를 만들고, 성능/접근성까지 챙기는 프론트엔드 개발자입니다.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#works">프로젝트 보기</a>
+            <a class="btn btn--ghost" href="#services">가능한 작업</a>
+          </div>
+
+          <a class="hero__mail" href="mailto:jiuk9987@gmail.com">jiuk9987@gmail.com</a>
+        </div>
+
+        <div class="hero__center" aria-hidden="true">
+          <canvas class="spark" width="560" height="420" data-spark></canvas>
+          <div class="orbs" aria-hidden="true">
+            <span class="orb orb--1" data-parallax="0.6"></span>
+            <span class="orb orb--2" data-parallax="1.2"></span>
+            <span class="orb orb--3" data-parallax="0.9"></span>
+          </div>
+
+          <div class="brush" data-parallax="0.8"></div>
+          <div class="portrait" data-parallax="1.6">
+            <div class="portrait__face" aria-hidden="true"></div>
+            <div class="portrait__shirt" aria-hidden="true"></div>
+          </div>
+
+          <div class="chips" aria-hidden="true">
+            <span class="chip" data-parallax="1.1">React</span>
+            <span class="chip" data-parallax="1.4">TypeScript</span>
+            <span class="chip" data-parallax="0.9">A11y</span>
+          </div>
+        </div>
+
+        <aside class="hero__right">
+          <p class="hero__note">
+            디자인 시스템, 컴포넌트 설계, API 연동, 성능 최적화까지 한 번에.
+          </p>
+
+          <div class="badge">
+            <div class="badge__seal" aria-hidden="true"></div>
+            <div class="badge__text">
+              <div class="badge__top">BUILD</div>
+              <div class="badge__mid">SHIP</div>
+              <div class="badge__bot">FRONTEND DEV</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container split">
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon card__icon--teal" aria-hidden="true"></div>
+            <div class="card__body">
+              <h3 class="card__title">웹 프론트엔드</h3>
+              <p class="card__meta">React / Vanilla / SEO</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__icon card__icon--amber" aria-hidden="true"></div>
+            <div class="card__body">
+              <h3 class="card__title">반응형 UI</h3>
+              <p class="card__meta">Mobile-first / A11y</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__icon card__icon--coral" aria-hidden="true"></div>
+            <div class="card__body">
+              <h3 class="card__title">UI 컴포넌트</h3>
+              <p class="card__meta">Design System</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="content">
+          <h2 class="h2">어떤 일을 하나요?</h2>
+          <p class="p">
+            요구사항을 기능으로 “그럴듯하게” 만드는 것보다, 실제로 운영 가능한 품질로 만들고 배포까지 책임집니다.
+            UI 구현, API 연동, 상태관리, 성능/접근성 개선을 좋아합니다.
+          </p>
+          <p class="p">
+            작은 제품은 빠르게, 큰 제품은 확장 가능하게. 유지보수하기 쉬운 구조를 우선합니다.
+          </p>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__num">285+</div>
+              <div class="stat__label">커밋 수(대충)</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">190+</div>
+              <div class="stat__label">리뷰/이슈 해결</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">10</div>
+              <div class="stat__label">프로젝트 경험</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="works">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">프로젝트</h2>
+          <p class="p"></p>
+        </div>
+
+        <div class="grid">
+          <a class="work" href="https://github.com/MINI-FASTCAMPUS5/scheduler-front?tab=readme-ov-file" target="_blank" rel="noreferrer" aria-label="연간아이돌 GitHub로 이동">
+            <div class="work__thumb work__thumb--idol" style="--thumb: url('./assets/yeongan-idol.png')">
+              <img class="work__img" src="./assets/yeongan-idol.png" alt="연간아이돌 프로젝트 썸네일">
+            </div>
+            <div class="work__meta">
+              <div class="work__top">
+                <div class="work__title">연간아이돌</div>
+                <div class="work__tag">팀 프로젝트</div>
+              </div>
+              <p class="work__desc">연차/당직 대신 “공연 티켓”을 신청·승인하는 티케팅 서비스</p>
+              <div class="work__stack" aria-label="사용 기술">
+                <span class="stack">React</span>
+                <span class="stack">TypeScript</span>
+                <span class="stack">Vite</span>
+                <span class="stack">Tailwind</span>
+              </div>
+            </div>
+          </a>
+          <a class="work" href="https://github.com/yolo-wallet/yolo-wallet" target="_blank" rel="noreferrer" aria-label="YOLO Wallet GitHub로 이동">
+            <div class="work__thumb work__thumb--wallet" style="--thumb: url('./assets/yolo-wallet.png')">
+              <img class="work__img" src="./assets/yolo-wallet.png" alt="YOLO Wallet 프로젝트 썸네일">
+            </div>
+            <div class="work__meta">
+              <div class="work__top">
+                <div class="work__title">YOLO Wallet</div>
+                <div class="work__tag">Toy Project</div>
+              </div>
+              <p class="work__desc">소비 내역을 캘린더로 기록하고, 월/년 단위로 시각화하는 웹앱</p>
+              <div class="work__stack" aria-label="사용 기술">
+                <span class="stack">Next.js</span>
+                <span class="stack">TypeScript</span>
+                <span class="stack">Tailwind</span>
+                <span class="stack">Chart.js</span>
+              </div>
+            </div>
+          </a>
+          <a class="work" href="https://github.com/JoberChipFrappuccino/joberchip-fe" target="_blank" rel="noreferrer" aria-label="자버칩프라푸치노 GitHub로 이동">
+            <div class="work__thumb work__thumb--drink" style="--thumb: url('./assets/joberchip.png')">
+              <img class="work__img" src="./assets/joberchip.png" alt="자버칩프라푸치노 프로젝트 썸네일">
+            </div>
+            <div class="work__meta">
+              <div class="work__top">
+                <div class="work__title">자버칩프라푸치노</div>
+                <div class="work__tag">기업 연계</div>
+              </div>
+              <p class="work__desc">공유 페이지를 블록 단위로 편집·배치하는 협업형 페이지 빌더</p>
+              <div class="work__stack" aria-label="사용 기술">
+                <span class="stack">React</span>
+                <span class="stack">TypeScript</span>
+                <span class="stack">SCSS</span>
+                <span class="stack">Webpack</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="notes">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">블로그</h2>
+          <p class="p">트러블슈팅, 성능 튜닝, 개발 메모를 짧게 기록합니다.</p>
+        </div>
+
+        <div class="notes" data-notes>
+          <button class="note note--btn" type="button" data-note-id="design-system">
+            <h3 class="note__title">디자인 시스템을 코드로 유지하는 법</h3>
+            <p class="note__desc">토큰/컴포넌트/문서화를 같이 굴리는 실전 팁.</p>
+            <span class="note__date">Mar 31, 2026</span>
+          </button>
+          <button class="note note--btn" type="button" data-note-id="landing-checklist">
+            <h3 class="note__title">랜딩 페이지 체크리스트</h3>
+            <p class="note__desc">LCP/CLS, 폰트 로딩, 이미지 최적화로 체감 개선하기.</p>
+            <span class="note__date">Mar 12, 2026</span>
+          </button>
+          <button class="note note--btn" type="button" data-note-id="figma-handoff">
+            <h3 class="note__title">Figma → HTML 핸드오프</h3>
+            <p class="note__desc">제약조건/그리드/토큰 합의만 해도 QA가 줄어든다.</p>
+            <span class="note__date">Feb 22, 2026</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="experience">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">경력</h2>
+          <p class="p">요약 형태로만 적어두고, 자세한 내용은 프로젝트에서 보여주는 스타일입니다.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <div class="timeline__row">
+                <span class="timeline__role">Frontend Developer</span>
+                <span class="timeline__time">2023 — 2024</span>
+              </div>
+              <div class="timeline__org">개인 프로젝트 / 프리랜스</div>
+              <p class="timeline__desc">반응형 UI, 컴포넌트 설계, API 연동, 성능 최적화.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <div class="timeline__row">
+                <span class="timeline__role">Web Developer</span>
+                <span class="timeline__time">2020 — 2023</span>
+              </div>
+              <div class="timeline__org">팀 프로젝트</div>
+              <p class="timeline__desc">기능 구현, 유지보수, 협업(이슈/PR) 중심으로 개발.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="footer__brand">백지욱</div>
+        <div class="footer__sub">© <span data-year></span> 만든 사람: 백지욱</div>
+      </div>
+      <div class="footer__right">
+        <a class="footer__link" href="#services">서비스</a>
+        <a class="footer__link" href="#works">프로젝트</a>
+        <a class="footer__link" href="#notes">블로그</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="modal" data-note-modal>
+    <div class="modal__inner" role="document">
+      <div class="modal__head">
+        <div>
+          <div class="modal__meta">
+            <span class="modal__badge" data-note-tag></span>
+            <span class="modal__date" data-note-date></span>
+          </div>
+          <h2 class="modal__title" data-note-title></h2>
+        </div>
+        <button class="modal__close" type="button" aria-label="닫기" data-note-close>닫기</button>
+      </div>
+
+      <div class="modal__body" data-note-body></div>
+    </div>
+  </dialog>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
